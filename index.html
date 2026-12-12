@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Информация о личном резервном копировании каталога tgwatch в Google Drive.">
+  <title>tgwatch Backup — резервное копирование</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="brand" href="./">tgwatch <span>Backup</span></a>
+      <nav aria-label="Страницы">
+        <a href="./" aria-current="page">О приложении</a>
+        <a href="privacy.html">Конфиденциальность</a>
+        <a href="terms.html">Условия</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <h1>Личные резервные копии tgwatch</h1>
+      <p class="lead">tgwatch Backup сохраняет зашифрованные копии локального каталога tgwatch в Google Drive его владельца. Они позволяют восстановить каталог после потери рабочего компьютера или сервера.</p>
+    </section>
+    <section class="panel" aria-labelledby="process">
+      <h2 id="process">Как работает копирование</h2>
+      <ol class="steps">
+        <li><strong>Подготовка</strong><span>Создаётся снимок базы SQLite и проверяется его целостность.</span></li>
+        <li><strong>Шифрование</strong><span>Архив шифруется с помощью age до передачи в Google Drive.</span></li>
+        <li><strong>Проверка</strong><span>Скачанная копия сверяется с отправленной по SHA-256. Для восстановления нужен закрытый ключ владельца.</span></li>
+      </ol>
+    </section>
+    <section class="detail">
+      <h2>Доступ к Google Drive</h2>
+      <p>Разрешение <code>drive.file</code> используется для работы с папкой резервных копий и архивами, созданными приложением. Полный доступ к диску не запрашивается.</p>
+      <p>Этот сайт содержит описание и правила использования. Авторизация Google и копирование выполняются на устройстве владельца.</p>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <a href="privacy.html">Политика конфиденциальности</a>
+    <a href="terms.html">Условия использования</a>
+  </footer>
+</body>
+</html>
